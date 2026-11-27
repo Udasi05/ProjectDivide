@@ -36,3 +36,6 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Local secrets / config overrides ###
+application-local.properties

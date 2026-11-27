@@ -144,25 +144,16 @@ cd ProjectDivide
    ```sql
    CREATE DATABASE projectdivide;
    ```
-2. Configure `project-divide-backend/src/main/resources/application.properties` with your MySQL credentials (and optional Gmail SMTP credentials for sending onboarding emails when new employees are created):
+2. Configure your local MySQL credentials (and optional Gmail SMTP credentials for sending onboarding emails when new employees are created) by creating an untracked `project-divide-backend/src/main/resources/application-local.properties` file (automatically imported by `application.properties` and ignored by Git):
    ```properties
-   spring.application.name=projectdivide
-   spring.datasource.url=jdbc:mysql://localhost:3306/projectdivide
    spring.datasource.username=YOUR_MYSQL_USERNAME
    spring.datasource.password=YOUR_MYSQL_PASSWORD
-   spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
-
-   spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
-   spring.jpa.hibernate.ddl-auto=update
 
    # Optional: SMTP settings for employee credential emails
-   spring.mail.host=smtp.gmail.com
-   spring.mail.port=587
    spring.mail.username=YOUR_EMAIL
    spring.mail.password=YOUR_APP_PASSWORD
-   spring.mail.properties.mail.smtp.auth=true
-   spring.mail.properties.mail.smtp.starttls.enable=true
    ```
+   Alternatively, you can pass credentials via environment variables (`DB_USERNAME`, `DB_PASSWORD`, `MAIL_USERNAME`, `MAIL_PASSWORD`).
 3. Start the Spring Boot server (runs on `http://localhost:8080`):
 
    **Windows (PowerShell):**
