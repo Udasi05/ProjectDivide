@@ -27,31 +27,31 @@ Teams can plan sprint cycles, manage carry-over backlog items, collaborate acros
 
 ## ✨ Key Features
 
-- **📊 Executive Dashboard**
+- ** Executive Dashboard**
   - Personalized welcome banner displaying the active sprint window and overall completion progress bar.
   - Personal task breakdown across `To Do`, `In Progress`, and `Done` with quick task creation.
-- **🗓️ Sprints & Backlog Management**
+- ** Sprints & Backlog Management**
   - Full sprint lifecycle management: create, edit, start, stop, and delete sprints.
   - Accordion sections for **Current Active Sprint**, **Planned & Draft Sprints**, **Backlog**, and read-only **Completed Sprint History**.
   - Incomplete tasks from ended sprints automatically surface in the **Backlog** with one-click **Move to Sprint** rescheduling.
-- **📋 My Kanban**
+- ** My Kanban**
   - Personal drag-and-drop board (`To Do`, `In Progress`, `Done`) scoped to the active sprint, a specific sprint, or all sprints, with instant keyword filtering.
-- **👥 Team Kanban**
+- ** Team Kanban**
   - Switch between **Swimlane View** (collapsible per-employee lanes) and **Unified View**.
   - Drag and drop tasks across status columns or between team member lanes to update status and reassign ownership in one action.
-- **✅ Tasks Workspace**
+- ** Tasks Workspace**
   - Searchable, filterable task directory (by status, sprint, and assignee) with inline status updates and automatic lifecycle timestamps (`createdAt`, `startedAt`, `completedAt`).
-- **🪪 Team Directory & Role-Based Onboarding**
+- ** Team Directory & Role-Based Onboarding**
   - Role-based workspace with `Administrator` and `Team Member` badges and KPI cards for total members, admins, and active sprint participants.
   - Guided **Initial Admin Account** setup when starting from an empty database, plus automated onboarding credential emails via **Spring Mail**.
-- **📈 Delivery Analytics**
+- ** Delivery Analytics**
   - Filterable by sprint and assignment scope (`All Workspace Tasks` or `Assigned by Me`).
   - 4 KPI summary cards alongside 4 custom SVG charts:
     1. **Task Status Distribution** (Donut Chart)
     2. **Tasks per Employee** (Vertical Bar Chart)
     3. **Task Completion Duration** (Horizontal Bar Chart)
     4. **Tasks Created Over Time** (Multi-Line Chart)
-- **🧪 Offline Sample Data Mode**
+- ** Offline Sample Data Mode**
   - Built-in demo store lets you explore every page and workflow without running MySQL or Spring Boot (`password123` or one-click quick workspace sign-in).
 
 ---
