@@ -1,0 +1,5 @@
+.gradle-user-home/
+.angular/
+.DS_Store
+Thumbs.db
+*.log
